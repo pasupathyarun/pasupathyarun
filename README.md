@@ -14,13 +14,14 @@
 
 <h2 align="center">📌 About Me</h2>
 
-- 🎓 <em>✏️ A sentence about you and what you do.</em>
-- 🌐 <em>✏️ A sentence about you and what you do.</em>
-- 💻 <em>✏️ A sentence about you and what you do.</em>
-- 🎨 <em>✏️ A sentence about you and what you do.</em>
-- 🧠 <em>✏️ A sentence about you and what you do.</em>
-- 🚀 <em>✏️ A sentence about you and what you do.</em>
-- 🛠️ <em>✏️ A sentence about you and what you do.</em>
+- 🎓 <em>✏️ A curious learner with a passion for technology and innovation.</em>
+- 🌐 <em>✏️ Exploring Artificial Intelligence, Machine Learning, and Generative AI.</em>
+- 🔐 <em>✏️ Particularly interested in cybersecurity, LLM security, and AI jailbreak detection.</em>
+- 💻 <em>✏️ I enjoy turning ideas into practical software projects.</em>
+- 🤝 <em>✏️ Open to collaborating on AI, cybersecurity, and open-source projects.</em>
+- 🧠 <em>✏️ Fascinated by how intelligent systems work, fail, and improve.</em>
+- 🚀 <em>✏️ My goal is to build intelligent, reliable, and secure applicationso.</em>
+- 🛠️ <em>✏️ I learn best by building, testing, and refining my projects.</em>
 
 ---
 
