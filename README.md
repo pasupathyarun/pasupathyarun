@@ -3,7 +3,8 @@
 </p>
 
 <h3 align="center">
-  <em>✏️ A one-line intro about you.</em>
+  <em>👋 One-line introduction</em>
+  <em>Exploring AI, building software, and discovering what makes intelligent systems secure.</em>
 </h3>
 
 <p align="center">
