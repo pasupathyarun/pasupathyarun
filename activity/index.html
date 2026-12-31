@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0a1122">
+<title>Arun Pasupathy · GitHub activity</title>
+<style>
+:root{color-scheme:dark;--bg:#0a1122;--panel:#101b33;--outline:#2b4062;--soft:#a9bbda;--bright:#f3f7ff;--teal:#72ead4;--zero:#213150}
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(ellipse at 82% -20%,#243159 0,transparent 53%),var(--bg);min-height:100vh;color:var(--bright);font:16px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}
+main{max-width:1120px;margin:auto;padding:34px 36px 52px}
+a{color:var(--teal);text-underline-offset:.23em}
+nav,.row,.controls,.name,.legend,.keys,.readout,.group{display:flex;align-items:center}
+nav,.row,.readout{justify-content:space-between;gap:14px;flex-wrap:wrap}
+nav{border-bottom:1px solid var(--outline);padding-bottom:20px}
+nav a{font-size:15px;text-decoration:none}nav a:hover,.name:hover{text-decoration:underline}
+.name{font-size:17px;font-weight:650;gap:10px;color:var(--bright)}
+.terminal{font:700 18px/1 monospace;color:var(--teal);letter-spacing:-2px}
+header{margin:44px 0 27px}
+h1{font-size:clamp(30px,5.3vw,56px);line-height:1.12;letter-spacing:-.04em;margin:7px 0 13px}
+p{margin:0;color:var(--soft)}
+.eyebrow{font:600 13px/1.5 Menlo,Consolas,monospace;letter-spacing:.105em;color:var(--teal);text-transform:uppercase}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:28px 0}
+.stat{display:flex;flex-direction:column;border-left:2px solid var(--outline);padding:0 0 0 16px;color:var(--soft);font-size:15px}
+.stat strong{font-variant-numeric:tabular-nums;font-size:32px;font-weight:650;line-height:1.2;color:var(--bright);letter-spacing:-.03em}
+.stat:first-child{border-color:var(--teal)}.stat:nth-child(2){border-color:#b9a2ff}.stat:last-child{border-color:#ffc183}
+.card{border:1px solid var(--outline);border-radius:20px;background:linear-gradient(120deg,#111d37,#0d172d);padding:24px;box-shadow:0 20px 75px #02081624}
+.controls{gap:8px;flex-wrap:wrap;justify-content:flex-end}
+.group{border:1px solid var(--outline);border-radius:10px;padding:3px;background:#0a142b}
+button,select{border:1px solid var(--outline);border-radius:8px;color:var(--bright);background:#192944;font:inherit;font-weight:500;line-height:1.35;font-size:14px;min-height:38px;padding:8px 13px;cursor:pointer}
+button:hover,select:hover{border-color:var(--teal)}
+button[disabled]{opacity:.45;cursor:default}
+.group button{border:0;min-height:32px;background:transparent;color:var(--soft)}
+.group button[aria-pressed=true],#play{background:var(--teal);color:#071f2f;font-weight:650}
+#play{min-width:94px}
+button:focus-visible,a:focus-visible,select:focus-visible{outline:2px solid #fff;outline-offset:3px}
+.grid{display:grid;align-items:stretch;justify-items:stretch;gap:4px;position:relative;margin:28px 0 18px;font-size:13px;color:var(--soft);font-variant-numeric:tabular-nums}
+.grid.year{grid-template-columns:32px repeat(var(--weeks),minmax(0,1fr));grid-template-rows:22px repeat(7,auto)}
+.grid.month{grid-template-columns:repeat(7,minmax(0,1fr));max-width:720px;margin-inline:auto;gap:6px}
+.grid .label{align-self:center;line-height:1.15;pointer-events:none;white-space:nowrap}
+.grid.month .label{text-align:center;font-size:13px;margin-bottom:4px}
+.grid button{border:0;min-height:0;padding:0;background:var(--shade);transition:box-shadow .12s;position:relative;border-radius:3px}
+.grid.year button{width:100%;aspect-ratio:1}
+.grid.month button{height:45px;border-radius:7px}
+.grid.month button:not(.l0){color:#0b1426;font-weight:700}
+.grid.month button.l0{color:#c5d3ed}
+.grid button:hover,.grid button:focus-visible,.grid button[aria-pressed=true]{z-index:1;outline:2px solid #fff4d3;outline-offset:2px;box-shadow:0 0 19px #6cfce04d}
+.grid button[aria-pressed=true]{outline-color:#77ffe2}
+.legend{gap:5px;font-size:13px;justify-content:flex-end;color:var(--soft)}
+.legend i{width:13px;height:13px;border-radius:3px}.legend span:first-child{margin-right:4px}.legend span:last-child{margin-left:4px}
+.readout{border-top:1px solid var(--outline);margin-top:22px;padding-top:22px}
+.readout h2{font-size:25px;letter-spacing:-.025em;margin:0;line-height:1.35;font-variant-numeric:tabular-nums}
+.readout p{font-size:15px}
+.keys{gap:8px}.keys button{padding:10px 14px;font-size:17px}
+#jump{font-size:14px}
+footer{margin-top:20px;font-size:14px;color:var(--soft)}
+footer p+p{margin-top:12px}
+[hidden]{display:none!important}
+@media(max-width:770px){
+main{padding:18px 16px 30px}header{margin:29px 0 23px}.card{padding:16px 14px}.stat strong{font-size:26px}.stat{font-size:13px;padding-left:9px}.stats{gap:8px;margin:20px 0}.grid.year{gap:2px;grid-template-columns:repeat(var(--weeks),minmax(0,1fr));grid-template-rows:18px repeat(7,auto);font-size:10px}.weekday{display:none}.grid.year button{border-radius:2px}.readout{align-items:flex-start}.readout h2{font-size:22px}.controls{gap:6px}.name{font-size:15px}nav a{font-size:14px}
+}
+@media(max-width:480px){
+nav{gap:5px}.controls,.keys{width:100%;justify-content:space-between}.grid.year button{aspect-ratio:1/2}.grid.year{gap:2px}.grid.month{gap:5px}.grid.month button{height:38px}.stat strong{font-size:24px}.stat{font-size:12px}.grid.month .label{font-size:12px}h1{font-size:33px}.controls select{flex:1}#play{min-width:80px}.legend{font-size:12px}.grid{margin-top:22px}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<main>
+<nav><a class="name" href="https://github.com/pasupathyarun"><span class="terminal" aria-hidden="true">&gt;_</span> Arun Pasupathy</a><a href="https://github.com/pasupathyarun?tab=repositories">Repositories ↗</a></nav>
+<header>
+<div class="eyebrow">@pasupathyarun</div>
+<h1>GitHub activity</h1>
+<p id="range"></p>
+</header>
+<section class="stats" aria-label="Year in numbers">
+<div class="stat"><strong id="total"></strong>Contributions</div>
+<div class="stat"><strong id="days"></strong>Active days</div>
+<div class="stat"><strong id="streak"></strong>Longest streak</div>
+</section>
+<section class="card" aria-label="Contribution calendar">
+<div class="row">
+<div class="group"><button id="year">Year</button><button id="month">Month</button></div>
+<div class="controls">
+<select id="months" aria-label="Jump to month"></select>
+<button id="play" aria-label="Play active days">▶ Play</button>
+</div>
+</div>
+<div id="grid" class="grid" role="group" aria-label="Calendar dates" aria-describedby="hint"></div>
+<div class="legend" id="legend"><span>Less</span></div>
+<div class="readout">
+<div aria-live="polite" aria-atomic="true">
+<h2 id="count"></h2>
+<p id="date"></p>
+</div>
+<div class="keys">
+<button id="prev" aria-label="Previous active day" title="Previous active day">←</button>
+<button id="jump">Busiest day</button>
+<button id="next" aria-label="Next active day" title="Next active day">→</button>
+</div>
+</div>
+</section>
+<footer>
+<p id="hint">Select a date to see its count. Use the arrow keys to move around the calendar, or press Play to visit active days.</p>
+<p>From <a href="https://github.com/pasupathyarun#js-contribution-activity-description">Arun’s public GitHub calendar</a>. Dates follow GitHub’s UTC calendar.</p>
+</footer>
+</main>
+<script>
+'use strict';
+const data=/*CALENDAR_DATA*/[];
+const $=id=>document.getElementById(id);
+const fmt=(d,opts)=>d.toLocaleDateString('en-GB',{timeZone:'UTC',...opts});
+const full=dt=>fmt(dt,{weekday:'long',day:'numeric',month:'long',year:'numeric'});
+const short=dt=>fmt(dt,{day:'numeric',month:'short',year:'numeric'});
+const days=data.map(([iso,n,k],i)=>({iso,n,k,i,month:iso.slice(0,7),dt:new Date(iso+'T00:00:00Z')}));
+const active=days.filter(d=>d.n);
+const colors=['#213150','#3d9c9d','#62e0c8','#b9a2ff','#ffc183'];
+const total=days.reduce((a,d)=>a+d.n,0);
+const best=days.reduce((a,b)=>a.n>=b.n?a:b);
+const compact=matchMedia('(max-width:770px)');
+const allMonths=[...new Set(days.map(d=>d.month))];
+const names=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];
+const grid=$('grid');
+let mode=compact.matches?'month':'year', chosen=active.at(-1)||days.at(-1),timer=null;
+let longest=0,run=0;
+for(const d of days){run=d.n?run+1:0;longest=Math.max(longest,run)}
+$('range').textContent=short(days[0].dt)+' – '+short(days.at(-1).dt);
+$('total').textContent=total.toLocaleString('en-US');
+$('days').textContent=active.length;
+$('streak').textContent=longest+(longest===1?' day':' days');
+for(const m of [...allMonths].reverse()){
+ const group=days.filter(d=>d.month===m);
+ const label=fmt(group[0].dt,{month:'short',year:'numeric'})+' · '+group.reduce((sum,d)=>sum+d.n,0);
+ $('months').add(new Option(label,m));
+}
+for(const c of colors){const i=document.createElement('i');i.style.backgroundColor=c;$('legend').append(i)}
+$('legend').append('More');
+function description(d){return d.n+(d.n===1?' contribution':' contributions')}
+function show(d){$('count').textContent=description(d);$('date').textContent=full(d.dt)}
+function paint(){
+ $('months').value=chosen.month;
+ for(const el of grid.querySelectorAll('button')){
+  const on=Number(el.dataset.index)===chosen.i;
+  el.setAttribute('aria-pressed',String(on));el.tabIndex=on?0:-1;
+ }
+ show(chosen);
+}
+function stop(){clearInterval(timer);timer=null;$('play').textContent='▶ Play';$('play').setAttribute('aria-label','Play active days')}
+function select(d,manual=true){
+ if(manual)stop();
+ const rebuild=mode==='month'&&d.month!==chosen.month;
+ chosen=d;if(rebuild)render();else paint();
+}
+function cycle(step){
+ if(!active.length)return;
+ const a=step===1?active.find(d=>d.i>chosen.i):[...active].reverse().find(d=>d.i<chosen.i);
+ select(a||(step===1?active[0]:active.at(-1)),false)
+}
+function label(content,col,row,cls=''){
+ const el=document.createElement('span');el.className='label '+cls;el.textContent=content;el.style.gridRow=row;el.style.gridColumn=col;el.setAttribute('aria-hidden','true');grid.append(el)
+}
+function render(){
+ grid.replaceChildren();grid.className='grid '+mode;
+ $('year').setAttribute('aria-pressed',String(mode==='year'));
+ $('month').setAttribute('aria-pressed',String(mode==='month'));
+ const year=mode==='year';
+ const shift=compact.matches?1:2;
+ const pad=days[0].dt.getUTCDay(),weeks=Math.ceil((days.length+pad)/7);
+ grid.style.setProperty('--weeks',weeks);
+ if(year){
+  if(!compact.matches)for(const i of [1,3,5])label(names[i],1,i+2,'weekday');
+  let last=-20;
+  for(const d of days){
+   if(d.dt.getUTCDate()!==1)continue;
+   const col=Math.floor((d.i+pad)/7);
+   if(col-last<(compact.matches?7:4)||col>weeks-4)continue;
+   label(fmt(d.dt,{month:'short'}),col+shift,1);last=col;
+  }
+ }else{names.forEach((s,i)=>label(s,i+1,1))}
+ for(const d of days){
+  if(!year&&d.month!==chosen.month)continue;
+  const el=document.createElement('button');el.className='l'+d.k;el.dataset.index=d.i;
+  el.style.setProperty('--shade',colors[d.k]);el.style.gridColumn=year?Math.floor((d.i+pad)/7)+shift:d.dt.getUTCDay()+1;
+  if(year){el.style.gridRow=d.dt.getUTCDay()+2}
+  else{el.textContent=d.dt.getUTCDate();el.style.gridRow=Math.floor((d.dt.getUTCDate()-1+new Date(d.month+'-01T00:00:00Z').getUTCDay())/7)+2}
+  el.title=full(d.dt)+' · '+description(d);
+  el.setAttribute('aria-label',el.title);
+  el.onclick=()=>select(d);
+  el.onpointerenter=e=>{if(e.pointerType==='mouse'&&!timer)show(d)};
+  el.onpointerleave=()=>show(chosen);
+  grid.append(el);
+ }
+ paint();
+}
+grid.onkeydown=e=>{
+ const offset=({ArrowLeft:mode==='year'?-7:-1,ArrowRight:mode==='year'?7:1,ArrowUp:mode==='year'?-1:-7,ArrowDown:mode==='year'?1:7})[e.key];
+ if(!offset)return;e.preventDefault();
+ const d=days[Number(e.target.dataset.index)+offset];
+ if(d){select(d);grid.querySelector('[aria-pressed=true]').focus({preventScroll:true})}
+};
+$('year').onclick=()=>{stop();mode='year';render()};
+$('month').onclick=()=>{stop();mode='month';render()};
+$('months').onchange=e=>{stop();const group=days.filter(d=>d.month===e.target.value);chosen=group.reduce((a,b)=>a.n>=b.n?a:b);mode='month';render()};
+$('prev').onclick=()=>{stop();cycle(-1)};
+$('next').onclick=()=>{stop();cycle(1)};
+$('jump').onclick=()=>select(best);
+$('play').onclick=()=>{
+ if(timer){stop();return}
+ $('play').textContent='Ⅱ Pause';$('play').setAttribute('aria-label','Pause playback');cycle(1);timer=setInterval(()=>cycle(1),1700);
+};
+if(active.length<2)for(const id of ['play','prev','next'])$(id).disabled=true;
+if(!active.length)$('jump').disabled=true;
+document.addEventListener('visibilitychange',()=>{if(document.hidden)stop()});
+compact.addEventListener('change',render);
+render();
+</script>
+</body>
+</html>
