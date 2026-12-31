@@ -1,314 +1,66 @@
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=32&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&height=70&lines=Hi!+I'm+pasupathyarun+%F0%9F%91%8B" alt="Hey I'm Arun Pasupathyali" />
+  <img src="assets/arun.png" width="100%" alt="Arun Pasupathy — Computer vision, AI agents and RAG" />
 </p>
 
-<h3 align="center">
-  <em>👋 One-line introduction</em>
-</h3>
-<h3 align="center">
-  <em>Exploring AI, building software, and discovering what makes intelligent systems secure.</em>
-</h3>
+I’m **Arun Pasupathy**, a computer science graduate from **VIT Chennai**. I build AI tools that let people check the results, from seeing which part of an X-ray influenced a prediction to tracing a nutrition answer back to a paper.
 
-<p align="center">
-  <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Developer Banner" width="100%" />
+I use **Claude** and **coding agents** to build and test prototypes. My current focus is **retrieval-augmented generation (RAG)**, especially how to tell when a system should say “I don’t know.”
+
+## My stack
+
+<!-- Brand marks from Simple Icons (https://github.com/simple-icons/simple-icons), CC0. -->
+<p>
+  <img src="assets/stack/claude.svg" alt="Claude" />
+  <img src="assets/stack/agents.svg" alt="AI agents" />
+  <img src="assets/stack/rag.svg" alt="RAG" />
+  <img src="assets/stack/langgraph.svg" alt="LangGraph" />
+  <img src="assets/stack/ollama.svg" alt="Ollama" />
+  <br />
+  <img src="assets/stack/python.svg" alt="Python" />
+  <img src="assets/stack/pytorch.svg" alt="PyTorch" />
+  <img src="assets/stack/opencv.svg" alt="OpenCV" />
+  <img src="assets/stack/ultralytics.svg" alt="YOLO" />
+  <img src="assets/stack/scikitlearn.svg" alt="scikit-learn" />
+  <img src="assets/stack/pandas.svg" alt="pandas" />
+  <br />
+  <img src="assets/stack/fastapi.svg" alt="FastAPI" />
+  <img src="assets/stack/react.svg" alt="React" />
+  <img src="assets/stack/typescript.svg" alt="TypeScript" />
+  <img src="assets/stack/mysql.svg" alt="MySQL" />
+  <img src="assets/stack/docker.svg" alt="Docker" />
+  <img src="assets/stack/git.svg" alt="Git" />
 </p>
 
----
+## <img src="assets/whey.png" width="25" align="absmiddle" alt="" /> GymNutriAI · In development
 
-<h2 align="center">📌 About Me</h2>
+> **“The label says 24 g of protein. How much is in one scoop?”**
 
-- 🎓 <em>✏️ A curious learner with a passion for technology and innovation.</em>
-- 🌐 <em>✏️ Exploring Artificial Intelligence, Machine Learning, and Generative AI.</em>
-- 🔐 <em>✏️ Particularly interested in cybersecurity, LLM security, and AI jailbreak detection.</em>
-- 💻 <em>✏️ I enjoy turning ideas into practical software projects.</em>
-- 🤝 <em>✏️ Open to collaborating on AI, cybersecurity, and open-source projects.</em>
-- 🧠 <em>✏️ Fascinated by how intelligent systems work, fail, and improve.</em>
-- 🚀 <em>✏️ My goal is to build intelligent, reliable, and secure applicationso.</em>
-- 🛠️ <em>✏️ I learn best by building, testing, and refining my projects.</em>
+My local prototype reads whey labels and answers questions in English and Tanglish. You confirm the scanned values and see the calculation. If a serving is two equal scoops, **24 g per serving works out to 12 g per scoop**.
 
----
+For research questions, **LangGraph** coordinates keyword and semantic search across 29 sources. I run **Llama 3.2** locally through **Ollama** to help select passages. The app quotes them and links to the originals.
 
-<h2 align="center">🎯 What I Do</h2>
+**Next**, I’ll test the scanner on curved, reflective tubs and measure how often the chat finds a relevant passage or correctly says it couldn’t find one.
 
-<table>
-  <tr>
-    <td width="33%" align="center">
-      <h3>💻</h3>
-      <b>Full-Stack Development</b>
-      <p><em>✏️ Say this in your own words.</em></p>
-    </td>
-    <td width="33%" align="center">
-      <h3>🤖</h3>
-      <b>AI Integration</b>
-      <p><em>✏️ Say this in your own words.</em></p>
-    </td>
-    <td width="33%" align="center">
-      <h3>🎨</h3>
-      <b>UI/UX Design</b>
-      <p><em>✏️ Say this in your own words.</em></p>
-    </td>
-  </tr>
-</table>
+## Selected projects
 
----
+<img src="assets/scan.png" width="22" align="absmiddle" alt="" /> &nbsp;[**HandFracture AI**](https://github.com/pasupathyarun/HandFracture_AI) · [Inference pipeline](https://github.com/pasupathyarun/HandFracture_AI/blob/main/src/improved_pipeline.py)<br />
+A hand X-ray research prototype that combines ResNet-18 screening, YOLOv8 localization, uncertainty estimates and Grad-CAM heatmaps.
 
-<h2 align="center">📊 GitHub Stats & Overview</h2>
+<img src="assets/car.png" width="22" align="absmiddle" alt="" /> &nbsp;[**garageAI**](https://github.com/pasupathyarun/garageAI) · [Image quality checks](https://github.com/pasupathyarun/garageAI/blob/main/backend/quality/quality_assessor.py)<br />
+A camera guide for vehicle inspections. It tells you where to move and checks each photo for blur, exposure and framing before saving it.
 
-<table align="center" width="90%" border="0">
-  <tr>
-    <td width="50%" align="center" valign="middle">
-      <!---->
-    </td>
-    <td width="50%" align="center" valign="middle">
-      <img
-        <em>✏️ Say this in your own words.</em>
-        width="100%"
-        alt="Arun Pasupathy GitHub Streak"
-      />
-    </td>
-  </tr>
-</table>
+<img src="assets/weights.png" width="22" align="absmiddle" alt="" /> &nbsp;[**AR Fitness**](https://github.com/pasupathyarun/AR-Fitness) · [Squat counter](https://github.com/pasupathyarun/AR-Fitness/blob/main/src/components/Squats.js)<br />
+A React app that uses MediaPipe to track joint angles through a webcam and count squats, push-ups and curls aloud.
 
-<br/>
+<img src="assets/chart.png" width="22" align="absmiddle" alt="" /> &nbsp;[**Customer churn**](https://github.com/pasupathyarun/customer_churn) · [Analysis notebook](https://github.com/pasupathyarun/customer_churn/blob/main/notebooks/arun_edspark.ipynb)<br />
+I explored telecom customer data in pandas and evaluated a scikit-learn logistic regression model using precision, recall and F1.
 
-<p align="center">
-  <!---->✏️ Say this in your own words.</em>
-  />
-</p>
+## Background
 
-<br/>
+- As a machine learning intern at **Navitas Life Sciences**, I worked on text detection in scanned documents and speech recognition for medical audio.
+- At **Beebox Studios**, I built augmented reality experiences in Unity, including a Moon rover simulation.
+- For **MedAssist AI**, I built an X-ray screening prototype and a RAG chatbot that retrieves information from curated medical sources.
 
-<p align="center">
-  <img
-    width="48%"
-    src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=pasupathyarun&theme=nightowl"
-    <em>✏️ Say this in your own words.</em>
-  />
-  &nbsp;
-  <img
-    width="48%"
-    <em>✏️ Say this in your own words.</em>
-    <em>✏️ Say this in your own words.</em>
-  />
-</p>
+I’m interested in collaborating on **computer vision**, **AI safety** and **multilingual retrieval**.
 
-<br/>
-
-<p align="center">
-  <!---->✏️ Say this in your own words.</em>
-    width="100%"
-  />
-</p>
-
-<br/>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Joined%20GitHub-July%2018%2C%202025-011627?style=flat-square&logo=github&logoColor=7fdbca&labelColor=0b2942&color=011627" alt="Joined GitHub July 18, 2025" />
-</p>
-
----
-
-<h2 align="center">🏆 Achievements & Highlights</h2>
-
-<!-- ACHIEVEMENTS:START -->
-<p align="center">
-  <a href="https://github.com/pasupathyarun?tab=achievements" target="_blank">
-    <img src="https://github.githubassets.com/assets/quickdraw-default--light-8f798b35341a.png" width="90" alt="Achievement: Quickdraw" title="Achievement: Quickdraw" />
-  </a>
-  &nbsp;
-  <a href="https://github.com/pasupathyarun?tab=achievements" target="_blank">
-    <img src="https://github.githubassets.com/assets/yolo-default-be0bbff04951.png" width="90" alt="Achievement: YOLO" title="Achievement: YOLO" />
-  </a>
-</p>
-<!-- ACHIEVEMENTS:END -->
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Developer%20Program-Member-0969DA?style=flat-square&logo=github&logoColor=white" alt="Developer Program Member" />
-  &nbsp;&nbsp;
-  <img src="https://img.shields.io/badge/GitHub-PRO-8957E5?style=flat-square&logo=github&logoColor=white" alt="GitHub PRO" />
-</p>
-
----
-
-<h2 align="center">🚀 Featured Projects</h2>
-
-<!-- PROJECTS:START -->
-<div align="center">
-
-| 🚀 Project | 📖 Description |
-| :--- | :--- |
-| **[YearCraft](https://github.com/pasupathyarun?tab=repositories)** | No description provided. |
-| **[FableBox](https://github.com/pasupathyarun?tab=repositories)** | Fable Box is a private digital family memory platform designed to preserve, organize, and revisit cherished moments from weddings, birthdays, anniversaries, festivals, and family gatherings. Built with React, Node.js, MongoDB, and cloud storage to keep family memories accessible across generations. |
-| **[Academic-Registration-Portal-Y24](https://github.com/pasupathyarun?tab=repositories)** | Academic registration portal for KLEF Y24 (CSE-2) students and administrators. Supports cluster allocation, bucket-based course selection, faculty preference ranking, faculty directory lookup, student profile and password management, and centralized administrative oversight. |
-| **[G-Bhaanu](https://github.com/pasupathyarun?tab=repositories)** | No description provided. |
-| **[Zyndex](https://github.com/pasupathyarun?tab=repositories)** | No description provided. |
-
-</div>
-<!-- PROJECTS:END -->
-
----
-
-<h2 align="center">🛠️ Languages & Tools</h2>
-
-<div align="center">
-
-<h3 align="center">💻 Programming Languages</h3>
-<p align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="48" height="48" />
-  &nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" width="48" height="48" />
-  &nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="48" height="48" />
-  &nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="48" height="48" />
-  &nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="PHP" width="48" height="48" />
-</p>
-
-<h3 align="center">🎨 Frontend Development</h3>
-<p align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="48" height="48" />
-  &nbsp;&nbsp;
-  <img src="https://skillicons.dev/icons?i=nextjs" alt="Next.js" width="48" height="48" />
-  &nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="48" height="48" />
-  &nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="48" height="48" />
-  &nbsp;&nbsp;
-  <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="Tailwind CSS" width="48" height="48" />
-  &nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-original.svg" alt="Bootstrap" width="48" height="48" />
-</p>
-
-<h3 align="center">⚙️ Backend Development & Frameworks</h3>
-<p align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="48" height="48" />
-  &nbsp;&nbsp;
-  <img src="https://skillicons.dev/icons?i=express" alt="Express.js" width="48" height="48" />
-  &nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/spring/spring-original.svg" alt="Spring Boot" width="48" height="48" />
-</p>
-
-<h3 align="center">🗄️ Databases & Caching</h3>
-<p align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="48" height="48" />
-  &nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="48" height="48" />
-  &nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="48" height="48" />
-  &nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg" alt="Redis" width="48" height="48" />
-  &nbsp;&nbsp;
-  <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="SQLite" width="48" height="48" />
-</p>
-
-<h3 align="center">☁️ Cloud Platforms</h3>
-<p align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg" alt="Oracle Cloud" width="48" height="48" />
-  &nbsp;&nbsp;
-  <img src="https://www.vectorlogo.zone/logos/amazon_aws/amazon_aws-icon.svg" alt="AWS" width="48" height="48" />
-  &nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/azure/azure-original.svg" alt="Microsoft Azure" width="48" height="48" />
-  &nbsp;&nbsp;
-  <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="Google Cloud" width="48" height="48" />
-</p>
-
-<h3 align="center">🚀 DevOps & Infrastructure</h3>
-<p align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="48" height="48" />
-  &nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/kubernetes/kubernetes-plain.svg" alt="Kubernetes" width="48" height="48" />
-  &nbsp;&nbsp;
-  <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="Jenkins" width="48" height="48" />
-</p>
-
-<h3 align="center">🛠️ Developer Tools & Design</h3>
-<p align="center">
-  <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="48" height="48" />
-  &nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg" alt="VS Code" width="48" height="48" />
-  &nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/figma/figma-original.svg" alt="Figma" width="48" height="48" />
-  &nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postman/postman-original.svg" alt="Postman" width="48" height="48" />
-  &nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/webpack/webpack-original.svg" alt="Webpack" width="48" height="48" />
-  &nbsp;&nbsp;
-  <img src="https://www.vectorlogo.zone/logos/vitejsdev/vitejsdev-icon.svg" alt="Vite" width="48" height="48" />
-</p>
-
-</div>
-
----
-
-<h2 align="center">🌐 Community & Leadership</h2>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/KLEF-ACM%20Student%20Chapter-0075FF?style=for-the-badge&logo=acm&logoColor=white" alt="KLEF ACM" />
-  &nbsp;
-  <img src="https://img.shields.io/badge/Role-Web%20Master-FF6C37?style=for-the-badge" alt="Role Web Master" />
-  &nbsp;
-  <img src="https://img.shields.io/badge/Community-Tech%20%26%20Open%20Source-2EA44F?style=for-the-badge" alt="Tech & Open Source" />
-</p>
-
-<table width="100%">
-  <tr>
-    <td width="33%" align="center">
-      <h3>🌐</h3>
-      <b>Digital Presence & Infrastructure</b>
-      <p><em>✏️ Say this in your own words.</em></p>
-    </td>
-    <td width="33%" align="center">
-      <h3>👥</h3>
-      <b>Mentorship & Collaboration</b>
-      <p><em>✏️ Say this in your own words.</em></p>
-    </td>
-    <td width="33%" align="center">
-      <h3>🚀</h3>
-      <b>Technical Initiatives</b>
-      <p><em>✏️ Say this in your own words.</em></p>
-    </td>
-  </tr>
-</table>
-
----
-
-<h2 align="center">🔗 Connect With Me</h2>
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/your-handle" target="_blank">
-    <img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg" alt="LinkedIn" width="40" height="40" />
-  </a>
-  &nbsp;&nbsp;
-  <a href="mailto:you@example.com">
-    <img src="https://upload.wikimedia.org/wikipedia/commons/7/7e/Gmail_icon_%282020%29.svg" alt="Email" width="40" height="40" />
-  </a>
-  &nbsp;&nbsp;
-  <a href="https://www.instagram.com/g_bhaanu_sai" target="_blank">
-    <img src="https://upload.wikimedia.org/wikipedia/commons/e/e7/Instagram_logo_2016.svg" alt="Instagram" width="40" height="40" />
-  </a>
-</p>
-
----
-
-<h2 align="center">🐍 Contribution Activity</h2>
-
-<p align="center">
-  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=pasupathyarun"><img src="https://www.gitskins.com/api/section/heatmap?username=pasupathyarun&theme=github-dark&mode=dark" alt="GitHub Contribution Snake" width="100%" /></a>
-</p>
-
----
-
-<p align="center">
-  <!---->
-</p>
-
-<h3 align="center">
-  <em>✏️ Say this in your own words.</em>
-</h3>
-
-<p align="center">
-  <sub>Designed & Developed by <a href="https://github.com/pasupathyarun">@pasupathyarun</a></sub>
-</p>
-
-<p align="center"><sub>Arun Pasupathy · <a href="https://www.gitskins.com/readme-generator?template=community-builder-s-showcase-ptec">Builder&#39;s Showcase</a> template by <a href="https://www.gitskins.com/creators/BhaanuG">@BhaanuG</a> · generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=pasupathyarun">GitSkins</a></sub></p>
+[Connect on LinkedIn](https://www.linkedin.com/in/arun-pasupathy-a6b666240/) · [Browse my repositories](https://github.com/pasupathyarun?tab=repositories)
