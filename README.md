@@ -6,6 +6,9 @@
   <em>👋 One-line introduction</em>
   <em>Exploring AI, building software, and discovering what makes intelligent systems secure.</em>
 </h3>
+<h3 align="center">
+  <em>Exploring AI, building software, and discovering what makes intelligent systems secure.</em>
+</h3>
 
 <p align="center">
   <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Developer Banner" width="100%" />
