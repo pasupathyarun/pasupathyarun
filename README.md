@@ -4,7 +4,6 @@
 
 <h3 align="center">
   <em>👋 One-line introduction</em>
-  <em>Exploring AI, building software, and discovering what makes intelligent systems secure.</em>
 </h3>
 <h3 align="center">
   <em>Exploring AI, building software, and discovering what makes intelligent systems secure.</em>
