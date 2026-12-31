@@ -76,8 +76,11 @@ My English and Tanglish prototype reads supplement labels, shows the math behind
 
 As a machine learning intern at **Navitas Life Sciences**, I worked on text detection in scanned documents and speech recognition for medical audio. At **Beebox Studios**, I built augmented reality experiences in Unity, including a Moon rover simulation.
 
-## GitHub activity
+<details>
+<summary><strong>View animated contributions</strong></summary>
 
 <a href="https://pasupathyarun.github.io/pasupathyarun/"><img src="https://pasupathyarun.github.io/pasupathyarun/calendar.svg" width="100%" alt="Animated contribution calendar. Open the interactive view to explore individual days." /></a>
 
 [Explore my activity](https://pasupathyarun.github.io/pasupathyarun/) by month, select a date or play through active days.
+
+</details>
