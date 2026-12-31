@@ -1,15 +1,28 @@
 <p align="center">
-  <img src="assets/arun.png" width="100%" alt="Arun Pasupathy — Computer vision, AI agents and RAG" />
+  <img src="assets/arun.png" width="100%" alt="Arun Pasupathy — Neural networks, computer vision and cybersecurity" />
 </p>
 
-I’m **Arun Pasupathy**, a computer science graduate from **VIT Chennai**. I build AI tools that let people check the results, from seeing which part of an X-ray influenced a prediction to tracing a nutrition answer back to a paper.
+## About me
 
-I use **Claude** and **coding agents** to build and test prototypes. My current focus is **retrieval-augmented generation (RAG)**, especially how to tell when a system should say “I don’t know.”
+I’m **Arun Pasupathy**. After earning my B.Tech in CSE at VIT Chennai, I’m now pursuing a **two-year M.Tech in Computer Science and Engineering at VIT Vellore**.
+
+I work on **neural networks, computer vision, AI agents and cybersecurity**. I like turning ideas from research papers into working prototypes. Then I test how they handle new datasets, different hardware and incomplete information.
+
+I use **Claude** and coding agents to write and test software. For retrieval-augmented generation (**RAG**), I work with **LangGraph** and local models through **Ollama**.
+
+[LinkedIn](https://www.linkedin.com/in/arun-pasupathy-a6b666240/) · [Repositories](https://github.com/pasupathyarun?tab=repositories) · [Activity calendar](https://pasupathyarun.github.io/pasupathyarun/)
 
 ## My stack
 
 <!-- Brand marks from Simple Icons (https://github.com/simple-icons/simple-icons), CC0. -->
 <p>
+  <img src="assets/stack/neural.svg" alt="Neural networks" />
+  <img src="assets/stack/pytorch.svg" alt="PyTorch" />
+  <img src="assets/stack/ultralytics.svg" alt="YOLO" />
+  <img src="assets/stack/tensorflow.svg" alt="TensorFlow" />
+  <img src="assets/stack/openvino.svg" alt="OpenVINO" />
+  <img src="assets/stack/opencv.svg" alt="OpenCV" />
+  <br />
   <img src="assets/stack/claude.svg" alt="Claude" />
   <img src="assets/stack/agents.svg" alt="AI agents" />
   <img src="assets/stack/rag.svg" alt="RAG" />
@@ -17,50 +30,54 @@ I use **Claude** and **coding agents** to build and test prototypes. My current 
   <img src="assets/stack/ollama.svg" alt="Ollama" />
   <br />
   <img src="assets/stack/python.svg" alt="Python" />
-  <img src="assets/stack/pytorch.svg" alt="PyTorch" />
-  <img src="assets/stack/opencv.svg" alt="OpenCV" />
-  <img src="assets/stack/ultralytics.svg" alt="YOLO" />
-  <img src="assets/stack/scikitlearn.svg" alt="scikit-learn" />
+  <img src="assets/stack/numpy.svg" alt="NumPy" />
   <img src="assets/stack/pandas.svg" alt="pandas" />
+  <img src="assets/stack/scipy.svg" alt="SciPy" />
+  <img src="assets/stack/scikitlearn.svg" alt="scikit-learn" />
+  <br />
+  <img src="assets/stack/wazuh.svg" alt="Wazuh" />
+  <img src="assets/stack/fluentd.svg" alt="Fluentd" />
+  <img src="assets/stack/opentelemetry.svg" alt="OpenTelemetry" />
+  <img src="assets/stack/linux.svg" alt="Linux" />
+  <img src="assets/stack/docker.svg" alt="Docker" />
   <br />
   <img src="assets/stack/fastapi.svg" alt="FastAPI" />
   <img src="assets/stack/react.svg" alt="React" />
   <img src="assets/stack/typescript.svg" alt="TypeScript" />
   <img src="assets/stack/mysql.svg" alt="MySQL" />
-  <img src="assets/stack/docker.svg" alt="Docker" />
   <img src="assets/stack/git.svg" alt="Git" />
 </p>
 
-## <img src="assets/whey.png" width="25" align="absmiddle" alt="" /> GymNutriAI · In development
+## Current projects
 
-> **“The label says 24 g of protein. How much is in one scoop?”**
+<img src="assets/scan.png" width="22" align="absmiddle" alt="" /> &nbsp;[**HandFracture AI**](https://github.com/pasupathyarun/HandFracture_AI) · [OpenVINO comparison](https://github.com/pasupathyarun/HandFracture_AI/blob/main/src/compare_backends.py)<br />
+I use ResNet-18 and YOLOv8 to screen hand X-rays and highlight possible fractures. I compare detections and inference times between OpenVINO on the CPU and PyTorch on the Apple GPU.
 
-My local prototype reads whey labels and answers questions in English and Tanglish. You confirm the scanned values and see the calculation. If a serving is two equal scoops, **24 g per serving works out to 12 g per scoop**.
+<img src="assets/depth.png" width="22" align="absmiddle" alt="" /> &nbsp;**SurgiDepth** · Stereo vision<br />
+I estimate depth from pairs of surgical images using neural networks such as RAFT-Stereo. A separate check flags regions where glare or disagreement between the two views makes the estimate unreliable.
 
-For research questions, **LangGraph** coordinates keyword and semantic search across 29 sources. I run **Llama 3.2** locally through **Ollama** to help select passages. The app quotes them and links to the originals.
+<img src="assets/shield.png" width="22" align="absmiddle" alt="" /> &nbsp;**TrustCTI** · Security monitoring<br />
+An empty log search can mean nothing happened or records went missing. I study how message counts and delivery gaps help distinguish the two in Wazuh and Fluentd.
 
-**Next**, I’ll test the scanner on curved, reflective tubs and measure how often the chat finds a relevant passage or correctly says it couldn’t find one.
+<img src="assets/whey.png" width="22" align="absmiddle" alt="" /> &nbsp;**GymNutriAI** · Nutrition and fitness<br />
+My English and Tanglish prototype reads supplement labels, shows the math behind each serving and answers questions with linked passages from research papers and health agencies.
 
-## Selected projects
+## More projects
 
-<img src="assets/scan.png" width="22" align="absmiddle" alt="" /> &nbsp;[**HandFracture AI**](https://github.com/pasupathyarun/HandFracture_AI) · [Inference pipeline](https://github.com/pasupathyarun/HandFracture_AI/blob/main/src/improved_pipeline.py)<br />
-A hand X-ray research prototype that combines ResNet-18 screening, YOLOv8 localization, uncertainty estimates and Grad-CAM heatmaps.
+<img src="assets/car.png" width="22" align="absmiddle" alt="" /> &nbsp;[**garageAI**](https://github.com/pasupathyarun/garageAI) guides the camera during vehicle inspections and [checks each photo](https://github.com/pasupathyarun/garageAI/blob/main/backend/quality/quality_assessor.py) for blur, exposure and framing.
 
-<img src="assets/car.png" width="22" align="absmiddle" alt="" /> &nbsp;[**garageAI**](https://github.com/pasupathyarun/garageAI) · [Image quality checks](https://github.com/pasupathyarun/garageAI/blob/main/backend/quality/quality_assessor.py)<br />
-A camera guide for vehicle inspections. It tells you where to move and checks each photo for blur, exposure and framing before saving it.
+<img src="assets/weights.png" width="22" align="absmiddle" alt="" /> &nbsp;[**AR Fitness**](https://github.com/pasupathyarun/AR-Fitness) uses React and MediaPipe to [track joint angles](https://github.com/pasupathyarun/AR-Fitness/blob/main/src/components/Squats.js) and count exercise repetitions aloud.
 
-<img src="assets/weights.png" width="22" align="absmiddle" alt="" /> &nbsp;[**AR Fitness**](https://github.com/pasupathyarun/AR-Fitness) · [Squat counter](https://github.com/pasupathyarun/AR-Fitness/blob/main/src/components/Squats.js)<br />
-A React app that uses MediaPipe to track joint angles through a webcam and count squats, push-ups and curls aloud.
+<img src="assets/chart.png" width="22" align="absmiddle" alt="" /> &nbsp;[**Customer churn**](https://github.com/pasupathyarun/customer_churn) is a [scikit-learn analysis](https://github.com/pasupathyarun/customer_churn/blob/main/notebooks/arun_edspark.ipynb) of telecom data using logistic regression.
 
-<img src="assets/chart.png" width="22" align="absmiddle" alt="" /> &nbsp;[**Customer churn**](https://github.com/pasupathyarun/customer_churn) · [Analysis notebook](https://github.com/pasupathyarun/customer_churn/blob/main/notebooks/arun_edspark.ipynb)<br />
-I explored telecom customer data in pandas and evaluated a scikit-learn logistic regression model using precision, recall and F1.
+<img src="assets/health.png" width="22" align="absmiddle" alt="" /> &nbsp;**MedAssist AI** combines an X-ray screening prototype with a chatbot that retrieves information from curated medical sources.
 
-## Background
+## Experience
 
-- As a machine learning intern at **Navitas Life Sciences**, I worked on text detection in scanned documents and speech recognition for medical audio.
-- At **Beebox Studios**, I built augmented reality experiences in Unity, including a Moon rover simulation.
-- For **MedAssist AI**, I built an X-ray screening prototype and a RAG chatbot that retrieves information from curated medical sources.
+As a machine learning intern at **Navitas Life Sciences**, I worked on text detection in scanned documents and speech recognition for medical audio. At **Beebox Studios**, I built augmented reality experiences in Unity, including a Moon rover simulation.
 
-I’m interested in collaborating on **computer vision**, **AI safety** and **multilingual retrieval**.
+## GitHub activity
 
-[Connect on LinkedIn](https://www.linkedin.com/in/arun-pasupathy-a6b666240/) · [Browse my repositories](https://github.com/pasupathyarun?tab=repositories)
+<a href="https://pasupathyarun.github.io/pasupathyarun/"><img src="https://pasupathyarun.github.io/pasupathyarun/calendar.svg" width="100%" alt="Animated contribution calendar. Open the interactive view to explore individual days." /></a>
+
+[Explore my activity](https://pasupathyarun.github.io/pasupathyarun/) by month, select a date or play through active days.
