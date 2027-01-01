@@ -64,7 +64,7 @@ My English and Tanglish prototype reads supplement labels, shows the math behind
 
 ## More projects
 
-<img src="assets/car.png" width="22" align="absmiddle" alt="" /> &nbsp;[**garageAI**](https://github.com/pasupathyarun/garageAI) guides the camera during vehicle inspections and [checks each photo](https://github.com/pasupathyarun/garageAI/blob/main/backend/quality/quality_assessor.py) for blur, exposure and framing.
+<img src="assets/car.png" width="22" align="absmiddle" alt="" /> &nbsp;[**garageAI**](https://github.com/pasupathyarun/garageAI) guides the camera during vehicle inspections and [checks each photo](https://github.com/pasupathyarun/garageAI/blob/main/backend/quality/quality_assessor.py) for blurs, exposure and framing.
 
 <img src="assets/weights.png" width="22" align="absmiddle" alt="" /> &nbsp;[**AR Fitness**](https://github.com/pasupathyarun/AR-Fitness) uses React and MediaPipe to [track joint angles](https://github.com/pasupathyarun/AR-Fitness/blob/main/src/components/Squats.js) and count exercise repetitions aloud.
 
